@@ -1,7 +1,3 @@
-<div align="center">
-    <img src="./assets/index.png">
-<br>
-
 This repository is used to **classify, organize, and keep track of my projects** across different domains.
 
 Rather than containing the projects themselves, `index` acts as a showroom for the things I build.
